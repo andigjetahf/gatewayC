@@ -1,0 +1,2 @@
+# Placeholder directory for TLS certificates (fullchain.pem, privkey.pem).
+# Private keys are ignored by .gitignore and must never be committed.
